@@ -68,7 +68,7 @@ h1 em{white-space:nowrap;font-style:italic;color:var(--teal);background:linear-g
 .hero-art{position:relative;width:min(440px,86vw);aspect-ratio:1;justify-self:center}
 .orbit{position:absolute;inset:-4%;border-radius:50%;border:2px dashed color-mix(in srgb,var(--teal) 55%,transparent);animation:spin 60s linear infinite}
 .disc{position:absolute;inset:6%;border-radius:50%;overflow:hidden;background:linear-gradient(160deg,var(--teal),var(--deep));padding:8px;box-shadow:0 30px 70px color-mix(in srgb,var(--teal) 25%,transparent)}
-.disc img{width:100%;height:100%;object-fit:cover;object-position:45% 38%;border-radius:50%}
+.disc img{width:100%;height:100%;object-fit:cover;object-position:50% 35%;border-radius:50%}
 .seal{position:absolute;top:-2%;right:-2%;width:118px;height:118px;border-radius:50%;background:var(--deep);display:grid;place-items:center;box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.08)}
 .seal svg{position:absolute;inset:0;animation:spin 18s linear infinite}
 .seal text{font-size:10.5px;font-weight:700;letter-spacing:2.2px;fill:#d7f7f2}
