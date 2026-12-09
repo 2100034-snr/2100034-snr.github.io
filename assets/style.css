@@ -145,6 +145,10 @@ h3{font-size:19px;line-height:1.35;font-weight:700;margin-bottom:8px}
 .chart-fig{background:#fff;border-radius:20px;padding:16px;border:1px solid var(--line);margin:0 0 48px;box-shadow:var(--shadow)}
 .chart-fig figcaption{color:#475569;font-size:13.5px;text-align:center;margin-top:6px}
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.video-card{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:var(--shadow);margin:0 0 18px}
+.video-card video{width:100%;display:block;aspect-ratio:16/9;background:#000}
+.video-card figcaption{padding:12px 18px;color:var(--ink-2);font-size:14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.v-tag{font-size:12px;font-weight:700;color:var(--on-teal);background:var(--teal);padding:3px 10px;border-radius:999px}
 .gallery.g4{margin-bottom:56px}
 .gallery .plan img{object-fit:contain;background:#fff}
 .gallery figure{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
