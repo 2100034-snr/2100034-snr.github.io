@@ -13,6 +13,18 @@
   document.getElementById('menuBtn').addEventListener('click', function () { menu.classList.toggle('open'); });
   menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { menu.classList.remove('open'); }); });
 
+  // silent orbit videos play only while on screen
+  if ('IntersectionObserver' in window) {
+    var vio = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        var v = e.target;
+        if (e.isIntersecting) { v.preload = 'auto'; var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+        else { v.pause(); }
+      });
+    }, { threshold: 0.4 });
+    document.querySelectorAll('video[data-autoplay]').forEach(function (v) { vio.observe(v); });
+  }
+
   // count-up numbers
   function countUp(el) {
     var end = parseFloat(el.dataset.count), dec = parseInt(el.dataset.dec || '0', 10), suf = el.dataset.suf || '';
