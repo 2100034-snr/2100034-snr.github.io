@@ -151,6 +151,8 @@ h3{font-size:19px;line-height:1.35;font-weight:700;margin-bottom:8px}
 .v-tag{font-size:12px;font-weight:700;color:var(--on-teal);background:var(--teal);padding:3px 10px;border-radius:999px}
 .gallery.g4{margin-bottom:56px}
 .gallery .plan img{object-fit:contain;background:#fff}
+.gallery.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.gallery.g2 img{aspect-ratio:16/10}
 .gallery figure{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
 .gallery img{aspect-ratio:16/9;object-fit:cover;transition:transform .5s}
 .gallery figure:hover img{transform:scale(1.06)}
