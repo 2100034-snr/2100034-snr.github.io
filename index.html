@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Naradev Roy (নরদেব রায়) | Civil Engineering, RUET | Academic Portfolio</title>
-<meta name="description" content="Naradev Roy (নরদেব রায়), undergraduate Civil Engineering student at Rajshahi University of Engineering & Technology (RUET). Research in remote sensing, transportation engineering and coastal embankments; structural design with ETABS, SAFE and RCDC.">
+<meta name="description" content="Naradev Roy (নরদেব রায়), Civil Engineering undergraduate at Rajshahi University of Engineering & Technology (RUET). Remote sensing, transportation engineering, coastal embankments and structural design with ETABS, SAFE and RCDC.">
 <meta name="keywords" content="Naradev Roy, নরদেব রায়, RUET, Civil Engineering, Rajshahi, Sundarbans, coastal embankment, road width, remote sensing, ETABS, SAFE, RCDC, AutoCAD">
 <meta name="author" content="Naradev Roy">
 <meta property="og:type" content="profile">
@@ -14,7 +14,11 @@
 <meta property="og:url" content="https://2100034-snr.github.io/">
 <link rel="canonical" href="https://2100034-snr.github.io/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Hind+Siliguri:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script>try{var t=localStorage.getItem('nr-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -24,94 +28,136 @@
   "image": "https://2100034-snr.github.io/assets/img/profile.jpg",
   "url": "https://2100034-snr.github.io/",
   "jobTitle": "Undergraduate Student, Civil Engineering",
-  "affiliation": {
-    "@type": "CollegeOrUniversity",
-    "name": "Rajshahi University of Engineering & Technology (RUET)",
-    "address": "Rajshahi, Bangladesh"
-  },
+  "affiliation": {"@type": "CollegeOrUniversity", "name": "Rajshahi University of Engineering & Technology (RUET)", "address": "Rajshahi, Bangladesh"},
   "email": "mailto:2100034@student.ruet.ac.bd",
-  "sameAs": [
-    "https://www.linkedin.com/in/naradev-roy-7a64bb307/",
-    "https://www.researchgate.net/profile/Naradev-Roy"
-  ],
+  "sameAs": ["https://www.linkedin.com/in/naradev-roy-7a64bb307/", "https://www.researchgate.net/profile/Naradev-Roy"],
   "knowsAbout": ["Civil Engineering", "Structural Design", "Remote Sensing", "Transportation Engineering", "Coastal Embankments", "Machine Learning", "ETABS", "SAFE", "RCDC", "AutoCAD", "SketchUp"]
 }
 </script>
 </head>
 <body>
 
-<header class="nav">
-  <div class="wrap nav-in">
-    <a href="#top" class="logo">N<span>R</span></a>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#education">Education</a>
-      <a href="#experience">Experience</a>
-      <a href="#publications">Publications</a>
-      <a href="#research">Research</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-    </nav>
+<!-- floating header -->
+<header class="topbar" id="topbar">
+  <a href="#top" class="brand"><span class="avatar">N</span><span class="brand-name">Naradev Roy</span></a>
+  <nav class="menu" id="menu">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#journey">Journey</a>
+    <a href="#work">Work</a>
+    <a href="#research">Research</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="top-actions">
+    <button class="icon-btn" id="themeBtn" aria-label="Switch light or dark theme">
+      <svg class="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+    </button>
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
 </header>
 
 <main id="top">
 
+<!-- HERO -->
 <section class="hero">
-  <div class="wrap hero-in">
-    <div class="hero-text">
-      <p class="eyebrow">Civil Engineering · RUET · Bangladesh</p>
-      <h1>Naradev Roy</h1>
+  <div class="wrap hero-grid">
+    <div class="hero-copy reveal">
+      <span class="status"><i></i> Open to research, internships &amp; graduate study</span>
+      <h1>Hi, I'm <em>Naradev Roy</em></h1>
       <p class="bn">নরদেব রায়</p>
-      <p class="lead">Undergraduate civil engineer at Rajshahi University of Engineering &amp; Technology. My work covers
-        <strong>remote sensing and machine learning</strong> for infrastructure, <strong>transportation engineering</strong>,
-        and <strong>structural design</strong> of buildings and public spaces.</p>
-      <div class="btns">
-        <a class="btn primary" href="#publications">View publication</a>
-        <a class="btn" href="mailto:2100034@student.ruet.ac.bd">Email me</a>
-        <a class="btn" href="https://www.linkedin.com/in/naradev-roy-7a64bb307/" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn" href="https://www.researchgate.net/profile/Naradev-Roy" target="_blank" rel="noopener">ResearchGate</a>
+      <p class="lead"><b>Civil Engineering</b> undergraduate at RUET, working where <b>satellite data</b>, <b>transportation</b>
+        and <b>structural design</b> meet.</p>
+      <a href="#research" class="pill-link"><span class="pl-ico">✦</span> Conference paper on Sundarbans embankment failure <span class="arrow">→</span></a>
+      <div class="cta">
+        <a class="btn solid" href="#work">See my work <span class="b-ico">↓</span></a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </div>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/naradev-roy-7a64bb307/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M6.5 9.5v8M6.5 6.5v.01M11 17.5v-4.5a2.5 2.5 0 0 1 5 0v4.5M11 9.5v8"/></svg>LinkedIn</a>
+        <a href="https://www.researchgate.net/profile/Naradev-Roy" target="_blank" rel="noopener"><span class="rg">RG</span>ResearchGate</a>
+        <a href="mailto:2100034@student.ruet.ac.bd"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg>Email</a>
+        <span class="loc">📍 Rajshahi, Bangladesh</span>
       </div>
     </div>
-    <div class="hero-photo">
-      <div class="ring"><img src="assets/img/profile.jpg" alt="Photo of Naradev Roy" width="600" height="600"></div>
+
+    <div class="hero-art reveal">
+      <div class="orbit"></div>
+      <div class="disc"><img src="assets/img/profile.jpg" alt="Photo of Naradev Roy" width="600" height="600"></div>
+      <div class="seal" aria-hidden="true">
+        <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+          <text><textPath href="#circ">RUET · CIVIL ENGINEERING ·</textPath></text></svg>
+        <span>CE<br>RUET</span>
+      </div>
+      <div class="float f-cgpa"><b data-count="3.60" data-dec="2">3.60</b><small>CGPA / 4.00</small></div>
+      <div class="float f-tag1">Remote Sensing</div>
+      <div class="float f-tag2">Structural Design</div>
     </div>
   </div>
-  <div class="wrap facts">
-    <div><span class="k">Roll</span><span class="v">2100034</span></div>
-    <div><span class="k">Series</span><span class="v">2021–22</span></div>
-    <div><span class="k">CGPA (7 semesters)</span><span class="v">3.60 / 4.00</span></div>
-    <div><span class="k">Expected graduation</span><span class="v">2027</span></div>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="track">
+      <span>ETABS</span><span>SAFE</span><span>RCDC</span><span>AutoCAD</span><span>SketchUp</span><span>ArcGIS Pro</span><span>Remote Sensing</span><span>Machine Learning</span><span>Transportation</span><span>Coastal Embankments</span><span>BNBC 2020</span>
+      <span>ETABS</span><span>SAFE</span><span>RCDC</span><span>AutoCAD</span><span>SketchUp</span><span>ArcGIS Pro</span><span>Remote Sensing</span><span>Machine Learning</span><span>Transportation</span><span>Coastal Embankments</span><span>BNBC 2020</span>
+    </div>
   </div>
 </section>
 
+<!-- ABOUT -->
 <section id="about" class="sec">
-  <div class="wrap">
-    <h2><span>01</span> About</h2>
-    <div class="about">
-      <p>I am a final-year B.Sc. student in the Department of Civil Engineering at RUET, Rajshahi. I enjoy problems where
-        field data, satellite imagery and engineering design meet: predicting where coastal embankments in the Sundarbans
-        may fail, measuring the real width of city roads from high-resolution imagery, and designing a flood-safe riverfront
-        on the Padma.</p>
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <p class="kicker">About me</p>
+      <h2>Who is Naradev Roy?</h2>
+      <p>I'm a final-year B.Sc. student in Civil Engineering at Rajshahi University of Engineering &amp; Technology (RUET),
+        series 2021–22, expecting to graduate in 2027.</p>
+      <p>I like problems where field data, satellite imagery and engineering design meet: predicting where coastal
+        embankments in the Sundarbans may fail, measuring the real width of city roads from high-resolution imagery, and
+        designing a flood-safe riverfront on the Padma.</p>
       <p>On the design side I model and check reinforced concrete structures with ETABS, SAFE and RCDC, and prepare
         drawings and 3D models in AutoCAD and SketchUp.</p>
-      <div class="tags">
-        <span>Remote sensing</span><span>Machine learning</span><span>Coastal &amp; water resources</span>
-        <span>Transportation</span><span>Structural design</span><span>GIS &amp; CAD</span>
-      </div>
+    </div>
+    <div class="stats reveal">
+      <div class="stat"><b data-count="3.60" data-dec="2">3.60</b><span>CGPA out of 4.00</span></div>
+      <div class="stat"><b data-count="1">1</b><span>Conference paper</span></div>
+      <div class="stat"><b data-count="10.8" data-dec="1" data-suf=" km">10.8 km</b><span>City roads measured</span></div>
+      <div class="stat"><b data-count="5.00" data-dec="2">5.00</b><span>GPA in HSC &amp; SSC</span></div>
     </div>
   </div>
 </section>
 
-<section id="education" class="sec alt">
+<!-- SKILLS -->
+<section id="skills" class="sec alt">
   <div class="wrap">
-    <h2><span>02</span> Education</h2>
+    <div class="head reveal"><p class="kicker">Skills</p><h2>The tools behind my work</h2></div>
+    <div class="skill-grid">
+      <article class="skill reveal"><span class="abbr">ETB</span><h3>ETABS</h3><p>Analysis and design of reinforced concrete buildings.</p></article>
+      <article class="skill reveal"><span class="abbr">SFE</span><h3>SAFE</h3><p>Slab and foundation analysis and design.</p></article>
+      <article class="skill reveal"><span class="abbr">RCD</span><h3>RCDC</h3><p>Detailing and design checks of RC members.</p></article>
+      <article class="skill reveal"><span class="abbr">CAD</span><h3>AutoCAD</h3><p>Engineering drawings, including an 18-sheet A3 road width drawing set.</p></article>
+      <article class="skill reveal"><span class="abbr">SKP</span><h3>SketchUp</h3><p>3D models and visualisation of designs.</p></article>
+      <article class="skill reveal"><span class="abbr">GIS</span><h3>ArcGIS Pro</h3><p>Satellite imagery, georeferenced width mapping and spatial analysis.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section id="journey" class="sec">
+  <div class="wrap">
+    <div class="head reveal"><p class="kicker">Experience &amp; education</p><h2>Where I've learned &amp; worked</h2></div>
     <div class="timeline">
-      <div class="t-item">
-        <div class="t-date">2021–22 series · expected 2027</div>
-        <h3>B.Sc. in Civil Engineering <span class="gpa">CGPA 3.60 / 4.00</span></h3>
-        <p class="muted">Rajshahi University of Engineering &amp; Technology (RUET), Rajshahi, Bangladesh · CGPA after seven semesters (141 credits)</p>
+
+      <div class="t-card reveal">
+        <span class="when">22 Feb 2026 – 5 Mar 2026 · Rajshahi</span>
+        <h3>Industrial Training</h3>
+        <p class="org">Public Works Department (PWD), Rajshahi PWD Division-1 · Ministry of Housing and Public Works</p>
+        <p>Successfully completed the industrial training programme under the guidance of Rajshahi PWD Division-1.</p>
+      </div>
+
+      <div class="t-card reveal">
+        <span class="when">2021–22 series · expected 2027 · Rajshahi</span>
+        <h3>B.Sc. in Civil Engineering</h3>
+        <p class="org">Rajshahi University of Engineering &amp; Technology (RUET) · <b class="hl">CGPA 3.60 / 4.00</b> after seven semesters (141 credits)</p>
         <div class="gpa-chart" aria-label="Semester GPA by term">
           <div class="bar" style="--g:3.45"><b>3.45</b><span>1-1</span></div>
           <div class="bar" style="--g:3.37"><b>3.37</b><span>1-2</span></div>
@@ -121,164 +167,120 @@
           <div class="bar top" style="--g:3.81"><b>3.81</b><span>3-2</span></div>
           <div class="bar" style="--g:3.79"><b>3.79</b><span>4-1</span></div>
         </div>
-        <p class="muted small-note">Semester GPA (out of 4.00): bars start at 3.00. Best term: 3.81 in 3rd year even semester; 3.79 in 4th year odd semester.</p>
-        <p><strong>A+ courses:</strong> Design of Steel Structures · Hydrology, Irrigation &amp; Flood Management ·
-          Engineering Hydraulics · Engineering Geology &amp; Geomorphology · Basic Electrical Engineering ·
-          Computer Aided Drafting · Reinforced Concrete Sessional-II · Structural Analysis &amp; Design Sessional-I ·
-          Geotechnical Engineering Sessional-I · Environmental Engineering Sessional-I · Mechanics of Materials Sessional ·
-          Numerical Methods &amp; Computer Programming Sessional · Details of Estimating · Engineering Materials Sessional ·
-          Fluid Mechanics Sessional</p>
+        <p class="note">Semester GPA out of 4.00; bars start at 3.00.</p>
+        <p><b>A+ courses:</b> Design of Steel Structures · Hydrology, Irrigation &amp; Flood Management · Engineering Hydraulics ·
+          Engineering Geology &amp; Geomorphology · Basic Electrical Engineering · Computer Aided Drafting · Reinforced Concrete
+          Sessional-II · Structural Analysis &amp; Design Sessional-I · Geotechnical Engineering Sessional-I · Environmental
+          Engineering Sessional-I · Mechanics of Materials Sessional · Numerical Methods &amp; Computer Programming Sessional ·
+          Details of Estimating · Engineering Materials Sessional · Fluid Mechanics Sessional</p>
       </div>
-      <div class="t-item">
-        <div class="t-date">2021</div>
-        <h3>Higher Secondary Certificate (HSC), Science <span class="gpa">GPA 5.00 / 5.00</span></h3>
-        <p class="muted">Police Lines School &amp; College, Rangpur · Board of Intermediate and Secondary Education, Dinajpur</p>
+
+      <div class="t-card reveal">
+        <span class="when">2021 · Rangpur</span>
+        <h3>Higher Secondary Certificate (HSC), Science</h3>
+        <p class="org">Police Lines School &amp; College, Rangpur · Dinajpur Board · <b class="hl">GPA 5.00 / 5.00</b></p>
         <p>A+ in all subjects: Bangla, English, ICT, Physics, Chemistry, Biology and Higher Mathematics.</p>
       </div>
-      <div class="t-item">
-        <div class="t-date">2019</div>
-        <h3>Secondary School Certificate (SSC), Science <span class="gpa">GPA 5.00 / 5.00</span></h3>
-        <p class="muted">Baninagar High School, Lalmonirhat · Board of Intermediate and Secondary Education, Dinajpur</p>
+
+      <div class="t-card reveal">
+        <span class="when">2019 · Lalmonirhat</span>
+        <h3>Secondary School Certificate (SSC), Science</h3>
+        <p class="org">Baninagar High School, Lalmonirhat · Dinajpur Board · <b class="hl">GPA 5.00 / 5.00</b></p>
         <p>A+ in all subjects, including Mathematics, Physics, Chemistry, Biology and Higher Mathematics.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section id="experience" class="sec">
+<!-- WORK -->
+<section id="work" class="sec alt">
   <div class="wrap">
-    <h2><span>03</span> Experience</h2>
-    <div class="exp">
-      <div class="exp-badge">PWD</div>
-      <div>
-        <div class="t-date">22 February 2026 – 5 March 2026</div>
-        <h3>Industrial Training, Public Works Department (PWD)</h3>
-        <p class="muted">Rajshahi PWD Division-1 · Ministry of Housing and Public Works, Government of Bangladesh</p>
-        <p>Successfully completed the industrial training programme under the guidance of Rajshahi PWD Division-1.</p>
+    <div class="head reveal"><p class="kicker">Projects</p><h2>Things I've measured &amp; designed</h2></div>
+
+    <article class="feature reveal">
+      <div class="f-media"><img src="assets/img/road_map.jpg" alt="Road width map of Rajshahi city on satellite imagery" loading="lazy"></div>
+      <div class="f-body">
+        <span class="badge">★ Undergraduate research · Transportation</span>
+        <h3>Road width measurement of Rajshahi city roads from satellite imagery</h3>
+        <p>Measured the right-of-way width of five major Rajshahi roads at 54 cross-sections on 0.3 m satellite imagery and
+          produced a georeferenced width map and an A3 CAD drawing set. The measurements were compared with automatic
+          classification, historical imagery (2019–2023) and OpenStreetMap. Those methods were not reliable enough, so
+          the measured widths remain the reference. Lane widths on the Talaimari–Bhadra road were also estimated from
+          street-level images.</p>
+        <div class="kpis">
+          <div><b>5</b><span>Roads</span></div><div><b>10.8 km</b><span>Surveyed</span></div>
+          <div><b>54</b><span>Sections</span></div><div><b>18</b><span>A3 sheets</span></div>
+        </div>
+        <div class="chips"><span>ArcGIS Pro</span><span>Python</span><span>AutoCAD (DXF)</span><span>OpenStreetMap</span></div>
       </div>
+    </article>
+    <figure class="chart-fig reveal">
+      <img src="assets/img/road_widths_chart.jpg" alt="Chart of measured road widths along each road" loading="lazy">
+      <figcaption>Measured widths (ft) along each road and their spread by road.</figcaption>
+    </figure>
+
+    <article class="feature flip reveal">
+      <div class="f-media"><img src="assets/img/fultola_01_aerial_overview.jpg" alt="Aerial render of the Fultola riverfront design" loading="lazy"></div>
+      <div class="f-body">
+        <span class="badge">CE 4004 Capstone · Group 6 · 2026</span>
+        <h3>Design of a riverfront open space at Fultola, Rajshahi</h3>
+        <p>A complete project package for a public open space on the bank of the Padma: feasibility, environmental and
+          social studies, architectural concept, preliminary structural design to BNBC 2020, bill of quantities, technical
+          specification and tender document.</p>
+        <ul class="ticks">
+          <li>Open-air stage with terrace seating for about 300 people, food court, kiosks, play area and viewing deck</li>
+          <li>332 m RC flood parapet (crest +20.65 m PWD) with removable flood boards, drains, flap gates and pumps</li>
+          <li>Pile-supported viewing deck, embankment stability with a drainage filter, 1:12 wheelchair ramp</li>
+        </ul>
+        <div class="kpis">
+          <div><b>Tk 7.92 cr</b><span>Estimate</span></div><div><b>332 m</b><span>Flood parapet</span></div>
+          <div><b>~300</b><span>Seats</span></div><div><b>8</b><span>Report files</span></div>
+        </div>
+        <div class="chips"><span>BNBC 2020</span><span>Structural design</span><span>Estimation &amp; BoQ</span><span>3D visualisation</span></div>
+      </div>
+    </article>
+    <div class="gallery">
+      <figure class="reveal"><img src="assets/img/fultola_03_muktomancha.jpg" alt="Muktomancha open-air stage render" loading="lazy"><figcaption>Muktomancha (open-air stage)</figcaption></figure>
+      <figure class="reveal"><img src="assets/img/fultola_08_viewing_deck.jpg" alt="River viewing deck render" loading="lazy"><figcaption>River viewing deck</figcaption></figure>
+      <figure class="reveal"><img src="assets/img/fultola_05_promenade.jpg" alt="Riverside promenade render" loading="lazy"><figcaption>Promenade</figcaption></figure>
+      <figure class="reveal"><img src="assets/img/fultola_09_boat_ghat.jpg" alt="Boat ghat render" loading="lazy"><figcaption>Boat ghat and pontoon</figcaption></figure>
+      <figure class="reveal"><img src="assets/img/fultola_10_night_stage.jpg" alt="Night view of the stage" loading="lazy"><figcaption>Stage at night</figcaption></figure>
     </div>
   </div>
 </section>
 
-<section id="publications" class="sec alt">
+<!-- RESEARCH -->
+<section id="research" class="sec">
   <div class="wrap">
-    <h2><span>04</span> Publications</h2>
-    <article class="pub">
-      <div class="pub-badge">Conference paper<br><small>Paper ID 924</small></div>
+    <div class="head reveal"><p class="kicker">Publications</p><h2>My research</h2></div>
+    <article class="paper reveal">
+      <div class="paper-side"><span class="ptype">Conference paper</span><b>ID 924</b></div>
       <div>
         <h3>Spatio-Temporal Prediction of Coastal Embankment Failure in Sundarbans: An Integrating Remote Sensing,
           Hydrodynamic and Machine Learning Approach</h3>
-        <p class="muted"><strong>Naradev Roy</strong> et al.</p>
-        <p>Combines satellite remote sensing, hydrodynamic conditions and machine-learning models to predict where and
-          when coastal embankments in the Sundarbans region are likely to fail, to help prioritise maintenance and
-          protect coastal communities.</p>
-        <div class="tags small"><span>Remote sensing</span><span>Hydrodynamics</span><span>Machine learning</span><span>Sundarbans</span></div>
-        <p class="more"><a href="https://www.researchgate.net/profile/Naradev-Roy" target="_blank" rel="noopener">See my ResearchGate profile →</a></p>
+        <p class="authors"><b>Naradev Roy</b> et al.</p>
+        <p>Combines satellite remote sensing, hydrodynamic conditions and machine-learning models to predict where and when
+          coastal embankments in the Sundarbans region are likely to fail, to help prioritise maintenance and protect
+          coastal communities.</p>
+        <div class="chips"><span>Remote sensing</span><span>Hydrodynamics</span><span>Machine learning</span><span>Sundarbans</span></div>
+        <a class="more" href="https://www.researchgate.net/profile/Naradev-Roy" target="_blank" rel="noopener">See my ResearchGate profile →</a>
       </div>
     </article>
   </div>
 </section>
 
-<section id="research" class="sec">
+<!-- CONTACT -->
+<section id="contact" class="sec contact">
   <div class="wrap">
-    <h2><span>05</span> Research</h2>
-    <div class="card wide">
-      <div class="card-media"><img src="assets/img/road_map.jpg" alt="Road width map of Rajshahi city drawn on satellite imagery" loading="lazy"></div>
-      <div class="card-body">
-        <p class="eyebrow">Undergraduate research · Transportation engineering</p>
-        <h3>Road width measurement of Rajshahi city roads from satellite imagery</h3>
-        <p>Measured the right-of-way width of five major Rajshahi roads (10.8 km, 54 cross-sections) on 0.3 m
-          satellite imagery and produced a georeferenced width map and A3 CAD drawing set. The manual widths were compared
-          with automatic classification, historical imagery (2019–2023) and OpenStreetMap; the comparison showed the
-          automatic and OSM-based methods were not reliable enough, so the measured widths remain the reference.
-          Lane widths on the Talaimari–Bhadra road were also estimated from street-level images.</p>
-        <ul class="stats">
-          <li><b>5</b> roads</li><li><b>10.8 km</b> surveyed</li><li><b>54</b> sections</li><li><b>18</b> A3 sheets</li>
-        </ul>
-        <div class="tags small"><span>ArcGIS Pro</span><span>Python</span><span>AutoCAD (DXF)</span><span>OpenStreetMap</span></div>
-      </div>
-    </div>
-    <figure class="figure">
-      <img src="assets/img/road_widths_chart.jpg" alt="Chart of measured road widths along each road" loading="lazy">
-      <figcaption>Measured widths (ft) along each road and their spread by road.</figcaption>
-    </figure>
-  </div>
-</section>
-
-<section id="projects" class="sec alt">
-  <div class="wrap">
-    <h2><span>06</span> Projects</h2>
-    <div class="card wide">
-      <div class="card-media"><img src="assets/img/fultola_01_aerial_overview.jpg" alt="Aerial render of the Fultola riverfront design" loading="lazy"></div>
-      <div class="card-body">
-        <p class="eyebrow">CE 4004 Capstone Project · Group 6 · 2026</p>
-        <h3>Design of a riverfront open space at Fultola, Rajshahi</h3>
-        <p>A complete project package for a public open space on the bank of the Padma: feasibility, environmental and
-          social studies, architectural concept, preliminary structural design to BNBC 2020, bill of quantities,
-          technical specification and tender document, with an estimated cost of Tk 7.92 crore.</p>
-        <ul class="list">
-          <li>Open-air stage (Muktomancha) with terrace seating for about 300 people, food court and kiosks, play area, pavilion and viewing deck</li>
-          <li>332 m RC flood parapet (crest +20.65 m PWD) with removable flood boards, drainage, flap gates and pumps</li>
-          <li>Pile-supported viewing deck, embankment stability with drainage filter, 1:12 wheelchair ramp</li>
-          <li>3D model, renders and a walkthrough film of the design</li>
-        </ul>
-        <div class="tags small"><span>BNBC 2020</span><span>Structural design</span><span>Estimation &amp; BoQ</span><span>3D visualisation</span></div>
-      </div>
-    </div>
-    <div class="gallery">
-      <figure><img src="assets/img/fultola_03_muktomancha.jpg" alt="Muktomancha open-air stage render" loading="lazy"><figcaption>Muktomancha (open-air stage)</figcaption></figure>
-      <figure><img src="assets/img/fultola_08_viewing_deck.jpg" alt="River viewing deck render" loading="lazy"><figcaption>River viewing deck</figcaption></figure>
-      <figure><img src="assets/img/fultola_05_promenade.jpg" alt="Riverside promenade render" loading="lazy"><figcaption>Promenade</figcaption></figure>
-      <figure><img src="assets/img/fultola_09_boat_ghat.jpg" alt="Boat ghat render" loading="lazy"><figcaption>Boat ghat and pontoon</figcaption></figure>
-      <figure><img src="assets/img/fultola_10_night_stage.jpg" alt="Night view of the stage" loading="lazy"><figcaption>Stage at night</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section id="skills" class="sec">
-  <div class="wrap">
-    <h2><span>07</span> Skills</h2>
-    <div class="skills">
-      <div class="skill-group">
-        <h3>Structural analysis &amp; design</h3>
-        <div class="chips"><span>ETABS</span><span>SAFE</span><span>RCDC</span><span>BNBC 2020</span></div>
-      </div>
-      <div class="skill-group">
-        <h3>Drafting &amp; 3D modelling</h3>
-        <div class="chips"><span>AutoCAD</span><span>SketchUp</span></div>
-      </div>
-      <div class="skill-group">
-        <h3>GIS &amp; remote sensing</h3>
-        <div class="chips"><span>ArcGIS Pro</span><span>Satellite imagery</span><span>OpenStreetMap</span></div>
-      </div>
-      <div class="skill-group">
-        <h3>Transportation</h3>
-        <div class="chips"><span>Traffic management</span><span>PTV VISSIM</span><span>Road geometry</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="contact" class="sec alt">
-  <div class="wrap contact">
-    <h2><span>08</span> Contact</h2>
-    <p class="lead">Open to research collaboration, internships and graduate study opportunities.</p>
-    <div class="contact-grid">
-      <a class="c-card" href="mailto:2100034@student.ruet.ac.bd">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
-        <span class="k">Email</span><span class="v">2100034@student.ruet.ac.bd</span>
-      </a>
-      <a class="c-card" href="https://www.linkedin.com/in/naradev-roy-7a64bb307/" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-        <span class="k">LinkedIn</span><span class="v">naradev-roy</span>
-      </a>
-      <a class="c-card" href="https://www.researchgate.net/profile/Naradev-Roy" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><text x="12" y="16" text-anchor="middle" font-size="9" font-family="Arial" font-weight="700" fill="currentColor">RG</text></svg>
-        <span class="k">ResearchGate</span><span class="v">Naradev-Roy</span>
-      </a>
-      <div class="c-card">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
-        <span class="k">Location</span><span class="v">RUET, Rajshahi, Bangladesh</span>
+    <div class="cta-box reveal">
+      <p class="kicker">Contact</p>
+      <h2>Let's work together.</h2>
+      <p>Open to research collaboration, internships and graduate study opportunities.</p>
+      <div class="c-grid">
+        <a class="c-card" href="mailto:2100034@student.ruet.ac.bd"><span class="c-k">Email</span><span class="c-v">2100034@student.ruet.ac.bd</span></a>
+        <a class="c-card" href="https://www.linkedin.com/in/naradev-roy-7a64bb307/" target="_blank" rel="noopener"><span class="c-k">LinkedIn</span><span class="c-v">naradev-roy</span></a>
+        <a class="c-card" href="https://www.researchgate.net/profile/Naradev-Roy" target="_blank" rel="noopener"><span class="c-k">ResearchGate</span><span class="c-v">Naradev-Roy</span></a>
+        <div class="c-card"><span class="c-k">Based in</span><span class="c-v">RUET, Rajshahi, Bangladesh</span></div>
       </div>
     </div>
   </div>
@@ -287,8 +289,12 @@
 </main>
 
 <footer class="foot">
-  <div class="wrap">© 2026 Naradev Roy · নরদেব রায় · Department of Civil Engineering, RUET</div>
+  <div class="wrap foot-in">
+    <span>© 2026 Naradev Roy · <span class="bn-s">নরদেব রায়</span></span>
+    <a href="#top">Back to top ↑</a>
+  </div>
 </footer>
 
+<script src="assets/main.js"></script>
 </body>
 </html>
